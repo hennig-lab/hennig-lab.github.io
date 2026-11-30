@@ -16,7 +16,7 @@ We are committed to building an inclusive workplace that prizes open communicati
 
 Please read the following information carefully before emailing.
 
-__I will be taking rotation students for Fall 2027__.
+__I will likely be taking rotation students for Fall 2027__.
 
 To rotate in the lab, you must first be admitted to a PhD program at Baylor College of Medicine or Rice University.
 
