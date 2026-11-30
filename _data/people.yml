@@ -12,6 +12,11 @@ ras:
   bio: "Mani is an undergraduate student at Rice University majoring in Computational and Applied Mathematics and Statistics."
   type: "RA"
   url: ""
+- name: "Phoebe Zhou"
+  image_path: "phoebe-zhou.png"
+  bio: "Phoebe is a high school student at Emma Willard School. She is interested in computational neuroscience and cognitive science, particularly the computational principles and neural mechanisms underlying learning and higher-level cognition. In her free time, Phoebe is either on a quest to find good food or happily eating it."
+  type: "RA"
+  url: ""
 
 postdocs:
 - name: "Hung-Yun Lu, PhD"
