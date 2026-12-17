@@ -12,6 +12,18 @@
   #   summary: ""
 2026:
   -
+    title: "Distinct tasks engage a shared neural subspace in human hippocampus and anterior cingulate cortex"
+    authors: "<b>Lu, HY</b>, Chericoni, A, Franch, M, .... Provenza NR, Sheth SA, Hayden, BY & <b>Hennig, JA</b>"
+    journal: "bioRxiv"
+    volume: ""
+    year: 2026
+    paper_url: "https://www.biorxiv.org/content/10.64898/2026.04.24.720703v2.abstract"
+    code_url: ""
+    short_name: "Lu2026"
+    imagetype: png
+    briefly: "How do neural circuits support multiple tasks? We recorded spiking activity from multiple neurons in the hippocampus (HPC) and anterior cingulate cortex (ACC) in human patients performing three unrelated tasks. We estimated neural subspaces during each task and found that they were largely unchanged across tasks. We speculate that the shared subspace acts as a constraint on the extent to which neural populations can reorganize their activity to support distinct tasks."
+    summary: ""
+  -
     title: "Phasic dopamine drives conditioned responding beyond its role in learning"
     authors: "<b>Hennig, JA</b>, Burrell M, Uchida, N, & Gershman, SJ"
     journal: "bioRxiv"
